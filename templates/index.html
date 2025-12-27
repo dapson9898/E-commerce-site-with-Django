@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yinka first Django Project</title>
+    {% load static %}
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="stylesheet" href='{% static "css/style.css" %}'>
+</head>
+<body>
+    <!-- python manage.py migrate -->
+    <h1>Your're so great {{name}}</h1>
+    {% for state in states %}
+        <p>{{state}}</p>
+    {% endfor %}
+    <img src="{% static "images/google.png" %}" alt="">
+    <img src="../static/images/google.png" alt="">
+    
+</body>
+</html>
